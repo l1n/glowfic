@@ -1,0 +1,21 @@
+current directory: /home/runner/work/glowfic/glowfic/vendor/bundle/ruby/4.0.0/gems/websocket-driver-0.8.2/ext/websocket-driver
+/opt/hostedtoolcache/Ruby/4.0.6/x64/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/runner/work/glowfic/glowfic/vendor/bundle/ruby/4.0.0/gems/websocket-driver-0.8.2/ext/websocket-driver
+make -j2 DESTDIR\= sitearchdir\=./.gem.20261202-2253-s7suy0 sitelibdir\=./.gem.20261202-2253-s7suy0 clean
+make: warning: -j2 forced in submake: resetting jobserver mode.
+
+current directory: /home/runner/work/glowfic/glowfic/vendor/bundle/ruby/4.0.0/gems/websocket-driver-0.8.2/ext/websocket-driver
+make -j2 DESTDIR\= sitearchdir\=./.gem.20261202-2253-s7suy0 sitelibdir\=./.gem.20261202-2253-s7suy0
+make: warning: -j2 forced in submake: resetting jobserver mode.
+compiling websocket_mask.c
+linking shared-object websocket_mask.so
+
+current directory: /home/runner/work/glowfic/glowfic/vendor/bundle/ruby/4.0.0/gems/websocket-driver-0.8.2/ext/websocket-driver
+make -j2 DESTDIR\= sitearchdir\=./.gem.20261202-2253-s7suy0 sitelibdir\=./.gem.20261202-2253-s7suy0 install
+make: warning: -j2 forced in submake: resetting jobserver mode.
+/usr/bin/install -c -m 0755 websocket_mask.so ./.gem.20261202-2253-s7suy0
+
+current directory: /home/runner/work/glowfic/glowfic/vendor/bundle/ruby/4.0.0/gems/websocket-driver-0.8.2/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20261202-2253-s7suy0 sitelibdir\=./.gem.20261202-2253-s7suy0 clean

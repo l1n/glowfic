@@ -1,0 +1,25 @@
+current directory: /home/runner/work/glowfic/glowfic/vendor/bundle/ruby/4.0.0/gems/byebug-13.0.0/ext/byebug
+/opt/hostedtoolcache/Ruby/4.0.6/x64/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/runner/work/glowfic/glowfic/vendor/bundle/ruby/4.0.0/gems/byebug-13.0.0/ext/byebug
+make -j2 DESTDIR\= sitearchdir\=./.gem.20261202-2253-kwwjlb sitelibdir\=./.gem.20261202-2253-kwwjlb clean
+make: warning: -j2 forced in submake: resetting jobserver mode.
+
+current directory: /home/runner/work/glowfic/glowfic/vendor/bundle/ruby/4.0.0/gems/byebug-13.0.0/ext/byebug
+make -j2 DESTDIR\= sitearchdir\=./.gem.20261202-2253-kwwjlb sitelibdir\=./.gem.20261202-2253-kwwjlb
+make: warning: -j2 forced in submake: resetting jobserver mode.
+compiling breakpoint.c
+compiling byebug.c
+compiling context.c
+compiling locker.c
+compiling threads.c
+linking shared-object byebug/byebug.so
+
+current directory: /home/runner/work/glowfic/glowfic/vendor/bundle/ruby/4.0.0/gems/byebug-13.0.0/ext/byebug
+make -j2 DESTDIR\= sitearchdir\=./.gem.20261202-2253-kwwjlb sitelibdir\=./.gem.20261202-2253-kwwjlb install
+make: warning: -j2 forced in submake: resetting jobserver mode.
+/usr/bin/install -c -m 0755 byebug.so ./.gem.20261202-2253-kwwjlb/byebug
+
+current directory: /home/runner/work/glowfic/glowfic/vendor/bundle/ruby/4.0.0/gems/byebug-13.0.0/ext/byebug
+make DESTDIR\= sitearchdir\=./.gem.20261202-2253-kwwjlb sitelibdir\=./.gem.20261202-2253-kwwjlb clean
